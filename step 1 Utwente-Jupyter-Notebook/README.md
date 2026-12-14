@@ -8,3 +8,6 @@ models saved by newer TensorFlow versions (Keras 3, for example on Google Colab)
 
 The result is `cifar10_bw_model.h5`, the input for step 2 (CPU inference on the Kria) and step 3a (quantization on
 the CAES server).
+
+Log hier in:
+jupyter.utwente.nl
