@@ -4,3 +4,12 @@ https://docs.google.com/spreadsheets/d/1v5CfKW-4g1dzg6gQuv7JmOqw-y-czfDb/edit?gi
 
 Video playlist with explainers
 https://www.youtube.com/watch?v=6HrpetCuJoA&list=PLo2ZwbR4rgUSKURdz-35U5dcxfc9D-buz&index=1
+
+
+CEAS server to compile the model to .xmodel
+ssh s<STUDENTNUMBER>@anton.ewi.utwente.nl
+
+
+KRIA BOARD SERVER
+http://caes-kria24.ewi.utwente.nl:9090/
+pass: is on canvas in the project announcement
