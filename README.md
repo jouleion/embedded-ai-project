@@ -11,10 +11,10 @@ Template code and setup for the final project of the Embedded AI course at the U
 | Step | Where | Folder | Main files |
 |---|---|---|---|
 | 1. Train the network (CIFAR-10, grayscale) | UT Jupyter Lab (TensorFlow 2.11) | [Utwente-Jupyter-Notebook](step%201%20Utwente-Jupyter-Notebook) | `Image_classification_model.ipynb` → `cifar10_bw_model.h5` |
-| 2. CPU inference (TensorFlow, batch size 1) | Kria KV260 | [Kria](step 2 Kria) | `kria_inference_CPU.py` |
+| 2. CPU inference (TensorFlow, batch size 1) | Kria KV260 | [Kria](step%202%20Kriastep 2 Kria) | `kria_inference_CPU.py` |
 | 3a. Quantize and compile (Vitis AI 2.5) | CAES server | [Anton-CAES-Server](Anton-CAES-Server) | `vitis-ai-quantization_grayscale.py`, `vai_c_tensorflow2` → `.xmodel` |
 | 3b. Own DPU bitstream (optional) | CAES server | [Anton-CAES-Server](Anton-CAES-Server) | DPU-PYNQ 2.5 → `dpu.bit/.hwh/.xclbin` |
-| 3c. DPU inference | Kria KV260 | [Kria](step 3 Anton-CAES-Server) | `kria_inference_DPU.ipynb` |
+| 3c. DPU inference | Kria KV260 | [Kria](step%202%20Kria) | `kria_inference_DPU.ipynb` |
 
 Each folder has its own `README.md` with the commands.
 
